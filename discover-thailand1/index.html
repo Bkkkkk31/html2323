@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101318">
+  <meta name="description"
+    content="DISCOVER THAILAND — สำรวจ 17 จังหวัดน่าเที่ยว ข้อมูลจังหวัด แผนที่ วางแผนทริป และสภาพอากาศ พร้อมสารบัญ 77 จังหวัด">
+  <title>หน้าแรก | DISCOVER THAILAND — เที่ยวไทยครบในที่เดียว</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="512x512" href="./favicon.png?v=20261130">
+  <link rel="shortcut icon" type="image/png" href="./favicon.png?v=20261130">
+  <link rel="apple-touch-icon" href="assets/img/duck-icon.png">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/creator-ui.css">
+  <script>
+    /* Preserve province links shared before Home was split from Explore. */
+    (() => {
+      const query = new URLSearchParams(location.search);
+      if (['province', 'tab', 'place', 'q'].some(name => query.has(name))) {
+        location.replace('explore.html' + location.search + location.hash);
+      }
+    })();
+  </script>
+  <script defer src="assets/js/data/provinces.js"></script>
+  <script defer src="assets/js/home.js"></script>
+</head>
+
+<body>
+  <svg class="icon-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="h-compass" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <path d="m16 8-2.5 5.5L8 16l2.5-5.5L16 8Z" />
+    </symbol>
+    <symbol id="h-search" viewBox="0 0 24 24">
+      <circle cx="10.8" cy="10.8" r="6.8" />
+      <path d="m16 16 4.5 4.5" />
+    </symbol>
+    <symbol id="h-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h16m-6-6 6 6-6 6" />
+    </symbol>
+    <symbol id="h-pin" viewBox="0 0 24 24">
+      <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 0 1 16 0Z" />
+      <circle cx="12" cy="10" r="2.5" />
+    </symbol>
+    <symbol id="h-route" viewBox="0 0 24 24">
+      <circle cx="6" cy="18" r="2" />
+      <circle cx="18" cy="6" r="2" />
+      <path d="M6 16V9a3 3 0 0 1 3-3h5m-3 12h4a3 3 0 0 0 3-3v-5" />
+    </symbol>
+    <symbol id="h-map" viewBox="0 0 24 24">
+      <path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6zm6-3v15m6-12v15" />
+    </symbol>
+    <symbol id="h-cloud" viewBox="0 0 24 24">
+      <path d="M7 18a5 5 0 1 1 1.8-9.7A6 6 0 0 1 20 12a3.5 3.5 0 0 1-1 6Z" />
+    </symbol>
+    <symbol id="h-book" viewBox="0 0 24 24">
+      <path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14" />
+    </symbol>
+    <symbol id="h-down" viewBox="0 0 24 24">
+      <path d="m6 9 6 6 6-6" />
+    </symbol>
+    <symbol id="h-calendar" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="2" />
+      <path d="M7 3v4m10-4v4M3 10h18" />
+    </symbol>
+    <symbol id="h-spark" viewBox="0 0 24 24">
+      <path d="m12 2 2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4L12 2Z" />
+    </symbol>
+  </svg>
+  <a class="skip-link" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
+  <div class="home-shell">
+    <header class="home-header">
+      <a class="home-brand" href="index.html" aria-label="Discover Thailand หน้าแรก"><img src="assets/img/duck-icon.png"
+          alt="" width="46" height="46"><span><strong>DISCOVER
+            <em>THAILAND</em></strong><small>คู่มือท่องเที่ยวและสารานุกรมจังหวัดไทย</small></span></a>
+      <div class="creator-badge" title="ผู้จัดทำเว็บไซต์" aria-label="ผู้จัดทำ นายกิตติพันธ์ เพชรงาม">
+        <span class="creator-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+            <circle cx="12" cy="7" r="4" />
+          </svg></span>
+        <span class="creator-info"><span class="creator-label">ผู้จัดทำ</span><span class="creator-name">นายกิตติพันธ์
+            เพชรงาม</span></span>
+      </div>
+      <nav class="home-primary-nav" aria-label="เมนูหลัก"><a class="current" href="index.html"
+          aria-current="page">หน้าแรก</a><a href="explore.html">สำรวจจังหวัด</a><a
+          href="explore.html?tab=all_provinces">77 จังหวัด</a><a
+          href="explore.html?tab=trip_planner">แผนเที่ยวของฉัน</a></nav>
+      <a class="home-header-action" href="explore.html"><svg class="icon">
+          <use href="#h-compass" />
+        </svg><span>เริ่มสำรวจ</span><svg class="icon icon-arrow">
+          <use href="#h-arrow" />
+        </svg></a>
+    </header>
+
+    <main id="main">
+      <section class="home-hero" aria-labelledby="homeTitle">
+        <div class="hero-copy">
+          <span class="hero-eyebrow"><span class="eyebrow-dot"></span> YOUR THAILAND TRAVEL COMPANION</span>
+          <h1 id="homeTitle">ค้นพบเมืองไทย<br>ในมุมที่<span>คุณเลือกเอง</span></h1>
+          <p class="hero-intro">จากเรื่องราวของแต่ละจังหวัด สถานที่น่าเที่ยว อาหารท้องถิ่น ไปจนถึงแผนการเดินทาง —
+            สำรวจทุกอย่างได้ในที่เดียว</p>
+          <form id="homeSearchForm" class="home-search-wrap" role="search" autocomplete="off">
+            <label class="home-search" for="homeSearchInput"><svg class="icon">
+                <use href="#h-search" />
+              </svg><input id="homeSearchInput" type="search" placeholder="ค้นหาจังหวัด สถานที่ หรืออาหารที่สนใจ..."
+                aria-label="ค้นหาจังหวัด สถานที่ หรืออาหาร" aria-controls="homeSuggestions"
+                aria-expanded="false"><button type="submit" aria-label="ค้นหา">ค้นหา <svg class="icon">
+                  <use href="#h-arrow" />
+                </svg></button></label>
+            <div id="homeSuggestions" class="home-suggestions" role="listbox" hidden></div>
+          </form>
+          <div class="home-hero-actions"><a class="primary-cta" href="explore.html"><svg class="icon">
+                <use href="#h-compass" />
+              </svg> สำรวจจังหวัด <svg class="icon">
+                <use href="#h-arrow" />
+              </svg></a><a class="secondary-cta" href="explore.html?tab=trip_planner"><svg class="icon">
+                <use href="#h-route" />
+              </svg> วางแผนทริป</a></div>
+          <div class="home-hero-note"><svg class="icon">
+              <use href="#h-spark" />
+            </svg> เริ่มจาก 17 จังหวัดที่มีบทความพร้อมอ่าน และสารบัญจังหวัดทั่วไทย</div>
+        </div>
+        <div class="hero-gallery" aria-label="ภาพบรรยากาศจากจังหวัดต่าง ๆ ในประเทศไทย">
+          <a class="hero-gallery-main gallery-tile" href="explore.html?province=chiangmai"><img id="homeHeroMain" src=""
+              alt="ภาพประกอบจังหวัดเชียงใหม่" loading="eager"><span class="gallery-shade"></span><span
+              class="tile-caption"><small>ภาคเหนือ</small><strong>เชียงใหม่</strong><span>สำรวจจังหวัด <svg
+                  class="icon">
+                  <use href="#h-arrow" />
+                </svg></span></span></a>
+          <a class="hero-gallery-secondary gallery-tile" href="explore.html?province=phuket"><img id="homeHeroSea"
+              src="" alt="ภาพประกอบจังหวัดภูเก็ต" loading="eager"><span class="gallery-shade"></span><span
+              class="tile-caption"><small>ภาคใต้</small><strong>ภูเก็ต</strong></span></a>
+          <a class="hero-gallery-small gallery-tile" href="explore.html?province=ayutthaya"><img id="homeHeroCulture"
+              src="" alt="ภาพประกอบจังหวัดพระนครศรีอยุธยา" loading="lazy"><span class="gallery-shade"></span><span
+              class="tile-caption"><small>ประวัติศาสตร์</small><strong>อยุธยา</strong></span></a>
+          <div class="hero-gallery-label"><svg class="icon">
+              <use href="#h-pin" />
+            </svg> สำรวจความงดงามทั่วไทย</div>
+        </div>
+      </section>
+
+      <section class="home-metrics" aria-label="จำนวนข้อมูลในระบบ">
+        <div><span class="metric-icon"><svg class="icon">
+              <use href="#h-book" />
+            </svg></span><span><strong id="homeProvinceCount">17</strong><small>จังหวัดมีบทความ</small></span></div>
+        <div><span class="metric-icon"><svg class="icon">
+              <use href="#h-map" />
+            </svg></span><span><strong>77</strong><small>จังหวัดในสารบัญ</small></span></div>
+        <div><span class="metric-icon"><svg class="icon">
+              <use href="#h-compass" />
+            </svg></span><span><strong id="homeRegionCount">6</strong><small>ภูมิภาคให้เลือก</small></span></div>
+        <div class="metrics-cta"><span>เริ่มต้นทำความรู้จักเมืองไทย</span><a
+            href="explore.html?tab=all_provinces">ดูสารบัญทั้งหมด <svg class="icon">
+              <use href="#h-arrow" />
+            </svg></a></div>
+      </section>
+
+      <section class="home-section destinations-section" aria-labelledby="destinationTitle">
+        <div class="home-section-top">
+          <div>
+            <div class="section-kicker">PLACES TO EXPLORE <span class="kicker-line"></span></div>
+            <h2 id="destinationTitle">เลือกจังหวัดที่อยากรู้จัก</h2>
+            <p>สำรวจสถานที่ ประวัติ และเรื่องราวในพื้นที่ที่คุณสนใจ</p>
+          </div><a class="section-link" href="explore.html">ดูทั้งหมด <svg class="icon">
+              <use href="#h-arrow" />
+            </svg></a>
+        </div>
+        <div class="region-filter" id="homeRegionFilters" aria-label="เลือกภูมิภาค" role="group"></div>
+        <div class="home-dest-grid" id="homeProvinceGrid" aria-live="polite"></div>
+      </section>
+
+      <section class="home-section tools-section" aria-labelledby="toolsTitle">
+        <div class="home-section-top">
+          <div>
+            <div class="section-kicker">TRAVEL MADE SIMPLE <span class="kicker-line"></span></div>
+            <h2 id="toolsTitle">ทุกอย่างสำหรับการเดินทาง</h2>
+            <p>เตรียมทริปของคุณจากข้อมูลและเครื่องมือที่มีอยู่แล้วใน Discover Thailand</p>
+          </div>
+        </div>
+        <div class="tools-grid">
+          <a class="tool-tile" href="explore.html?tab=map_explore"><span class="tool-icon"><svg class="icon">
+                <use href="#h-map" />
+              </svg></span><span
+              class="tool-content"><strong>แผนที่สถานที่</strong><small>ค้นหาพิกัดจุดหมายและเปิดนำทาง</small></span><svg
+              class="icon tool-arrow">
+              <use href="#h-arrow" />
+            </svg></a>
+          <a class="tool-tile" href="explore.html?tab=trip_planner"><span class="tool-icon"><svg class="icon">
+                <use href="#h-route" />
+              </svg></span><span
+              class="tool-content"><strong>วางแผนเที่ยวและงบ</strong><small>จัดลำดับจุดแวะและค่าใช้จ่าย</small></span><svg
+              class="icon tool-arrow">
+              <use href="#h-arrow" />
+            </svg></a>
+          <a class="tool-tile" href="explore.html?tab=forecast"><span class="tool-icon"><svg class="icon">
+                <use href="#h-cloud" />
+              </svg></span><span class="tool-content"><strong>พยากรณ์อากาศ 7
+                วัน</strong><small>ตรวจสอบสภาพอากาศก่อนออกเดินทาง</small></span><svg class="icon tool-arrow">
+              <use href="#h-arrow" />
+            </svg></a>
+          <a class="tool-tile" href="explore.html?tab=history"><span class="tool-icon"><svg class="icon">
+                <use href="#h-book" />
+              </svg></span><span
+              class="tool-content"><strong>ประวัติและวัฒนธรรม</strong><small>อ่านเรื่องราวและอัตลักษณ์แต่ละจังหวัด</small></span><svg
+              class="icon tool-arrow">
+              <use href="#h-arrow" />
+            </svg></a>
+        </div>
+      </section>
+
+      <section class="home-bottom-cta" aria-label="เริ่มวางแผนเที่ยว">
+        <div><span class="section-kicker">YOUR JOURNEY STARTS HERE</span>
+          <h2>พร้อมออกสำรวจประเทศไทยแล้วหรือยัง?</h2>
+          <p>เลือกจังหวัดที่สนใจ แล้วเริ่มบันทึกสถานที่ลงในทริปของคุณได้ทันที</p>
+        </div><a href="explore.html?tab=trip_planner" class="primary-cta">จัดทริปของฉัน <svg class="icon">
+            <use href="#h-arrow" />
+          </svg></a>
+      </section>
+    </main>
+    <footer class="home-footer">
+      <div class="home-footer-brand"><img src="assets/img/duck-icon.png" alt="" width="32" height="32"><span>DISCOVER
+          <strong>THAILAND</strong></span></div>
+      <p>คู่มือท่องเที่ยวและสารานุกรมจังหวัดไทย • ข้อมูลเบื้องต้นสำหรับวางแผน โปรดตรวจสอบข้อมูลปัจจุบันก่อนเดินทาง</p>
+      <span class="creator-credit">ผู้จัดทำ: นายกิตติพันธ์ เพชรงาม</span><span>© 2026 Discover Thailand</span>
+    </footer>
+  </div>
+</body>
+
+</html>
