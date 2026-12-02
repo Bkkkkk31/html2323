@@ -98,7 +98,7 @@
     $('provinceSelect').value = state.provinceId;
     $('regionTabs').innerHTML = regions.map(region => `<button type="button" class="region-button ${state.region === region ? 'active' : ''}" data-region="${esc(region)}" aria-pressed="${state.region === region}">${esc(region)}</button>`).join('');
     const visibleProvinces = availableProvinces();
-    $('provincePills').innerHTML = visibleProvinces.map(p => `<button type="button" class="province-pill ${p.id === state.provinceId ? 'active' : ''}" data-province="${esc(p.id)}" aria-pressed="${p.id === state.provinceId}">${esc(p.nameTh)}</button>`).join('');
+    $('provincePills').innerHTML = visibleProvinces.map(p => { const ch = (p.nameTh.replace(/^[เแโใไ]/, '')[0] || p.nameTh[0]); return `<button type="button" class="province-pill ${p.id === state.provinceId ? 'active' : ''}" data-province="${esc(p.id)}" aria-pressed="${p.id === state.provinceId}" style="--hue:${(regions.indexOf(p.region) * 47 + 190) % 360}"><span class="bead" aria-hidden="true">${esc(ch)}</span><span class="nav-text">${esc(p.nameTh)}</span><span class="nav-region">${esc(p.region.replace('ภาค',''))}</span></button>`; }).join('');
     const selectedNumber = visibleProvinces.findIndex(p => p.id === state.provinceId) + 1;
     $('provinceCount').textContent = state.region === 'ทั้งหมด'
       ? `ทั้งหมด ${provinces.length} จังหวัด`

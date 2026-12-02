@@ -124,3 +124,21 @@
     font-size: 9px;
   }
 }
+/* ===== Creator spotlight (v2): bold, high-contrast, easy to spot ===== */
+.creator-badge{position:relative;gap:12px;padding:9px 18px 9px 10px;border:1px solid transparent;border-radius:16px;overflow:hidden;
+  background:linear-gradient(#10202d,#0d1822) padding-box,linear-gradient(120deg,#35c4ff,#8b7bff 55%,#ff8fb8) border-box;
+  box-shadow:0 0 0 1px rgba(53,196,255,.12),0 8px 26px -8px rgba(53,196,255,.55)}
+.creator-badge::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.16) 50%,transparent 65%);transform:translateX(-120%);pointer-events:none}
+.creator-badge:hover{border-color:transparent;background:linear-gradient(#10202d,#0d1822) padding-box,linear-gradient(120deg,#35c4ff,#8b7bff 55%,#ff8fb8) border-box;transform:translateY(-2px);box-shadow:0 0 0 1px rgba(53,196,255,.25),0 12px 32px -8px rgba(53,196,255,.7)}
+.creator-badge:hover::after{transform:translateX(120%);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.creator-icon{width:44px;height:44px;flex-basis:44px;border:2px solid rgba(255,255,255,.85);border-radius:50%;color:#06293b;background:radial-gradient(circle at 32% 24%,#fff,#7fd8ff 65%,#3ea8ff);box-shadow:0 0 0 4px rgba(53,196,255,.18),0 4px 12px rgba(0,0,0,.35)}
+.creator-icon svg{width:22px;height:22px}
+.creator-info{gap:2px}
+.creator-label{color:#5fd0ff;font-size:11.5px;font-weight:700;letter-spacing:.08em}
+.creator-name{font-size:17px;font-weight:700;letter-spacing:.01em;color:#fff;text-shadow:0 1px 10px rgba(53,196,255,.45)}
+[data-theme="light"] .creator-badge{background:linear-gradient(#fff,#f2f9ff) padding-box,linear-gradient(120deg,#0aa5f0,#7a68ff 55%,#ff7aa8) border-box;box-shadow:0 8px 24px -10px rgba(0,140,220,.5)}
+[data-theme="light"] .creator-label{color:#0a86c4}
+[data-theme="light"] .creator-name{color:#0d1b27;text-shadow:none}
+@media(max-width:1100px){.creator-badge{padding:7px 14px 7px 8px}.creator-icon{width:38px;height:38px;flex-basis:38px}.creator-name{font-size:15px}.creator-label{font-size:11px}}
+@media(max-width:720px){.creator-badge{padding:6px 11px 6px 6px;border-radius:13px}.creator-icon{width:34px;height:34px;flex-basis:34px;border-radius:50%}.creator-name{font-size:13.5px}.creator-label{font-size:10.5px}}
+@media(max-width:390px){.creator-badge{padding:5px 9px 5px 5px}.creator-name{font-size:12.5px}}
